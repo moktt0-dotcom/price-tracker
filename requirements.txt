@@ -1,0 +1,4 @@
+beautifulsoup4>=4.12.0
+lxml>=5.0.0
+crawl4ai>=0.9.0
+replicate>=1.0.0
